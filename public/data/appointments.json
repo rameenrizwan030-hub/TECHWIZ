@@ -1,0 +1,56 @@
+[
+  {
+    "id": "apt-1",
+    "doctor": "Dr. Ayesha Khan",
+    "clinic": "Paws & Wellness Clinic",
+    "time": "09:00 AM",
+    "date": "Today",
+    "pet": "Bella (Dog) - Routine Wellness",
+    "status": "Booked"
+  },
+  {
+    "id": "apt-2",
+    "doctor": "Dr. Ayesha Khan",
+    "clinic": "Paws & Wellness Clinic",
+    "time": "10:00 AM",
+    "date": "Today",
+    "pet": "Open for booking",
+    "status": "Available"
+  },
+  {
+    "id": "apt-3",
+    "doctor": "Dr. Hamza Malik",
+    "clinic": "Happy Tails Animal Hospital",
+    "time": "11:30 AM",
+    "date": "Today",
+    "pet": "Rocky (Dog) - Orthopedic Follow-up",
+    "status": "Booked"
+  },
+  {
+    "id": "apt-4",
+    "doctor": "Dr. Sara Ahmed",
+    "clinic": "Whiskers & Wags Care",
+    "time": "02:00 PM",
+    "date": "Today",
+    "pet": "Open for booking",
+    "status": "Available"
+  },
+  {
+    "id": "apt-5",
+    "doctor": "Dr. Bilal Tariq",
+    "clinic": "Central Veterinary Hospital",
+    "time": "03:30 PM",
+    "date": "Today",
+    "pet": "Luna (Cat) - Dermatology Check",
+    "status": "Booked"
+  },
+  {
+    "id": "apt-6",
+    "doctor": "Dr. Fatima Noor",
+    "clinic": "Cat & Kitten Care Clinic",
+    "time": "05:00 PM",
+    "date": "Today",
+    "pet": "Open for booking",
+    "status": "Available"
+  }
+]

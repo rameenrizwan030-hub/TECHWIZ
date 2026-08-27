@@ -1,0 +1,74 @@
+[
+  {
+    "id": "doc-1",
+    "name": "Dr. Ayesha Khan",
+    "specialization": "Small Animal Medicine",
+    "experience": "9 years experience",
+    "clinic": "Paws & Wellness Clinic · Clifton",
+    "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80",
+    "description": "Known for calm consultations, preventive healthcare, and stress-free care plans for dogs and cats.",
+    "introduction": "Known for calm consultations, preventive healthcare, and stress-free care plans for dogs and cats.",
+    "days": ["Monday", "Wednesday", "Friday", "Saturday"],
+    "slots": ["09:00 AM", "10:00 AM", "11:30 AM", "02:00 PM", "03:30 PM", "05:00 PM"]
+  },
+  {
+    "id": "doc-2",
+    "name": "Dr. Hamza Malik",
+    "specialization": "Surgery & Orthopedics",
+    "experience": "12 years experience",
+    "clinic": "Happy Tails Animal Hospital · PECHS",
+    "image": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80",
+    "description": "Specialist in trauma recovery, soft tissue surgery, and compassionate urgent care procedures.",
+    "introduction": "Specialist in trauma recovery, soft tissue surgery, and compassionate urgent care procedures.",
+    "days": ["Tuesday", "Thursday", "Saturday", "Sunday"],
+    "slots": ["09:00 AM", "10:00 AM", "11:30 AM", "02:00 PM", "03:30 PM", "05:00 PM"]
+  },
+  {
+    "id": "doc-3",
+    "name": "Dr. Sara Ahmed",
+    "specialization": "Dermatology & Nutrition",
+    "experience": "7 years experience",
+    "clinic": "Whiskers & Wags Care · Gulshan",
+    "image": "https://images.unsplash.com/photo-1594824813596-f3630fcf20aa?auto=format&fit=crop&w=600&q=80",
+    "description": "Focuses on chronic skin allergies, coat recovery, and customized clinical nutrition plans.",
+    "introduction": "Focuses on chronic skin allergies, coat recovery, and customized clinical nutrition plans.",
+    "days": ["Monday", "Tuesday", "Thursday", "Friday"],
+    "slots": ["09:00 AM", "10:00 AM", "11:30 AM", "02:00 PM", "03:30 PM", "05:00 PM"]
+  },
+  {
+    "id": "doc-4",
+    "name": "Dr. Bilal Tariq",
+    "specialization": "Emergency & Critical Care",
+    "experience": "10 years experience",
+    "clinic": "Central Veterinary Hospital · DHA",
+    "image": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80",
+    "description": "Expert in diagnostics, acute resuscitation, and emergency patient stabilization.",
+    "introduction": "Expert in diagnostics, acute resuscitation, and emergency patient stabilization.",
+    "days": ["Monday", "Wednesday", "Thursday", "Sunday"],
+    "slots": ["09:00 AM", "10:00 AM", "11:30 AM", "02:00 PM", "03:30 PM", "05:00 PM"]
+  },
+  {
+    "id": "doc-5",
+    "name": "Dr. Fatima Noor",
+    "specialization": "Feline Specialist & Internal Medicine",
+    "experience": "8 years experience",
+    "clinic": "Cat & Kitten Care Clinic · Clifton",
+    "image": "https://images.unsplash.com/photo-1614608682850-e0d6ed316d47?auto=format&fit=crop&w=600&q=80",
+    "description": "Passionate about low-stress feline handling, endocrine disorders, and senior cat wellness.",
+    "introduction": "Passionate about low-stress feline handling, endocrine disorders, and senior cat wellness.",
+    "days": ["Tuesday", "Wednesday", "Friday", "Saturday"],
+    "slots": ["09:00 AM", "10:00 AM", "11:30 AM", "02:00 PM", "03:30 PM", "05:00 PM"]
+  },
+  {
+    "id": "doc-6",
+    "name": "Dr. Usman Raza",
+    "specialization": "Exotic Pets & Avian Care",
+    "experience": "6 years experience",
+    "clinic": "Pet Haven Clinic · North Nazimabad",
+    "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=600&q=80",
+    "description": "Specialized health management for rabbits, birds, pocket pets, and rescue animals.",
+    "introduction": "Specialized health management for rabbits, birds, pocket pets, and rescue animals.",
+    "days": ["Monday", "Wednesday", "Friday", "Sunday"],
+    "slots": ["09:00 AM", "10:00 AM", "11:30 AM", "02:00 PM", "03:30 PM", "05:00 PM"]
+  }
+]

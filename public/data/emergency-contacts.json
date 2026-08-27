@@ -1,0 +1,20 @@
+[
+  {
+    "type": "Veterinary Emergency",
+    "name": "24/7 Vet Support",
+    "phone": "+92 300 0000001",
+    "description": "Static project demonstration contact."
+  },
+  {
+    "type": "Poison Helpline",
+    "name": "Pet Poison Information",
+    "phone": "+92 300 0000002",
+    "description": "Static project demonstration contact."
+  },
+  {
+    "type": "Animal Support",
+    "name": "Local Animal Rescue",
+    "phone": "+92 300 0000003",
+    "description": "Static project demonstration contact."
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "story-1",
+    "petName": "Max",
+    "species": "Golden Retriever",
+    "title": "Max's New Active Home",
+    "adoptedBy": "The Siddiqui Family · DHA, Karachi",
+    "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=80",
+    "story": "Found abandoned during monsoon rains, Max was rescued, nursed back to health, and adopted by a loving family with two young boys. Today, he is thriving, loves morning park fetch games, and is an inseparable companion."
+  },
+  {
+    "id": "story-2",
+    "petName": "Luna",
+    "species": "Domestic Shorthair Cat",
+    "title": "Luna's Sunny Perch Sanctuary",
+    "adoptedBy": "Ayesha & Bilal · PECHS, Karachi",
+    "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+    "story": "Rescued as a fragile 3-week-old orphan kitten, Luna was nurtured by volunteer foster parents. She was adopted into a serene apartment and now spends her afternoons purring in sunny window spots and cuddling every evening."
+  },
+  {
+    "id": "story-3",
+    "petName": "Rocky",
+    "species": "German Shepherd Mix",
+    "title": "Rocky: From Road Injury to Loyal Protector",
+    "adoptedBy": "Dr. Hamza Malik · Clifton, Karachi",
+    "image": "https://images.unsplash.com/photo-1589941013453-ec89f33b5495?auto=format&fit=crop&w=800&q=80",
+    "story": "After undergoing surgery and months of rehabilitation for a highway leg fracture at our sanctuary, Rocky was adopted by a veterinarian. He has made a 100% recovery and is now a certified companion dog."
+  },
+  {
+    "id": "story-4",
+    "petName": "Snowy",
+    "species": "Mini Lop Rabbit",
+    "title": "Snowy's Indoor Bunny Kingdom",
+    "adoptedBy": "Zainab & Family · Gulshan, Karachi",
+    "image": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=800&q=80",
+    "story": "Rescued from an overcrowded market stall, Snowy found a safe haven in a spacious, bunny-proofed indoor home. He free-roams happily, enjoys fresh timothy hay treats, and greets his family with gentle nose boops."
+  },
+  {
+    "id": "story-5",
+    "petName": "Charlie",
+    "species": "Labrador Retriever",
+    "title": "Charlie's Seaside Beach Adventure",
+    "adoptedBy": "Tariq & Sons · Clifton Beach, Karachi",
+    "image": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=800&q=80",
+    "story": "Charlie was surrendered when his prior owners relocated abroad. He was adopted by a warm seaside household where he enjoys weekend beach walks, swimming, and sleeping peacefully by his young best friend's bed."
+  },
+  {
+    "id": "story-6",
+    "petName": "Bella",
+    "species": "Persian Calico Mix Cat",
+    "title": "Bella's Peaceful Studio Haven",
+    "adoptedBy": "Maryam Raza · North Nazimabad, Karachi",
+    "image": "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80",
+    "story": "Bella came to our adoption center when her elderly owner passed away. She was adopted by a work-from-home designer and now lives a blissful life relaxing in cozy plush beds and keeping her human calm and inspired."
+  }
+]

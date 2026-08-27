@@ -1,0 +1,66 @@
+[
+  {
+    "id": "vid-1",
+    "title": "How to Brush Your Dog's Coat Properly",
+    "category": "Grooming",
+    "description": "Step-by-step techniques to detangle coats, reduce shedding, and ensure brushing is calm and comfortable.",
+    "thumbnail": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.youtube.com/watch?v=1Hyg5qT8Y7A"
+  },
+  {
+    "id": "vid-2",
+    "title": "Cat Care 101: Essentials for Every Cat Parent",
+    "category": "Cat care",
+    "description": "Simple everyday habits covering litter box setup, scratching trees, feeding routines, and indoor activity.",
+    "thumbnail": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.youtube.com/watch?v=JxWf8pTz4sY"
+  },
+  {
+    "id": "vid-3",
+    "title": "Positive Reinforcement Dog Training Guide",
+    "category": "Training",
+    "description": "Build deep trust and rapid learning with short, reward-based obedience sessions at home.",
+    "thumbnail": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.youtube.com/watch?v=V8D3J4wQ6uE"
+  },
+  {
+    "id": "vid-4",
+    "title": "Pet Nutrition: Portion Control & Healthy Diets",
+    "category": "Nutrition",
+    "description": "Learn how veterinarians assess balanced proteins, portion sizing, healthy treats, and hydration.",
+    "thumbnail": "https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.youtube.com/watch?v=2QZ3wqZ8r0c"
+  },
+  {
+    "id": "vid-5",
+    "title": "At-Home Pet First Aid & Emergency Response",
+    "category": "Pet health",
+    "description": "Vital CPR basics, wound bandaging methods, and how to safely stabilize a pet before reaching the vet clinic.",
+    "thumbnail": "https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.youtube.com/watch?v=5JmK3x5mM5A"
+  },
+  {
+    "id": "vid-6",
+    "title": "Complete Puppy Care: The First 48 Hours",
+    "category": "Dog care",
+    "description": "Essential guidance on puppy-proofing rooms, establishing sleeping schedules, and calm crate introduction.",
+    "thumbnail": "https://images.unsplash.com/photo-1591769225440-811ad7d6eab2?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.youtube.com/watch?v=YF_dF3yY8q8"
+  },
+  {
+    "id": "vid-7",
+    "title": "Stress-Free Bath Time Routine for Pets",
+    "category": "Grooming",
+    "description": "Make bath time pleasant and calm with gentle water temperature control and positive reinforcement.",
+    "thumbnail": "https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.youtube.com/watch?v=2w8E8V7aB4I"
+  },
+  {
+    "id": "vid-8",
+    "title": "Daily Pet Health Checks: 2-Minute Full Body Scan",
+    "category": "General pet-care tips",
+    "description": "A quick visual check for ears, eyes, paws, gums, and skin to detect health issues before they become serious.",
+    "thumbnail": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.youtube.com/watch?v=k5q6U7a9F9I"
+  }
+]

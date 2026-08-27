@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "name": "Cozy Cat Bed",
+    "category": "Beds",
+    "price": 3200,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=700&q=80",
+    "description": "Ultra-soft plush cave bed designed to give cats and small pets secure, warm sleep."
+  },
+  {
+    "id": 2,
+    "name": "Orthopedic Memory Foam Dog Bed",
+    "category": "Beds",
+    "price": 5800,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=80",
+    "description": "Therapeutic memory foam base supporting joint relief, spinal alignment, and restful recovery."
+  },
+  {
+    "id": 3,
+    "name": "Plush Donut Calming Bed",
+    "category": "Beds",
+    "price": 4200,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=700&q=80",
+    "description": "Round shag faux-fur bed with raised rim providing head support and anxiety-relieving security."
+  },
+  {
+    "id": 4,
+    "name": "Elevated Breathable Pet Cot",
+    "category": "Beds",
+    "price": 4900,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1535294435445-d7249524ef2e?auto=format&fit=crop&w=700&q=80",
+    "description": "Cooling raised mesh cot that promotes airflow and keeps pets comfortable indoors and outdoors."
+  },
+  {
+    "id": 5,
+    "name": "Pet Brush",
+    "category": "Grooming",
+    "price": 950,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=700&q=80",
+    "description": "Dual-sided pin and bristle brush for daily detangling and smoothing coat shine."
+  },
+  {
+    "id": 6,
+    "name": "Deshedding Undercoat Rake",
+    "category": "Grooming",
+    "price": 1450,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1527526029430-319f10814151?auto=format&fit=crop&w=700&q=80",
+    "description": "Gently removes loose undercoat and deep tangles without scratching sensitive pet skin."
+  },
+  {
+    "id": 7,
+    "name": "Hypoallergenic Oatmeal Shampoo",
+    "category": "Grooming",
+    "price": 1250,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=700&q=80",
+    "description": "Soothing natural formula with colloidal oatmeal and aloe vera to relieve dry, itchy skin."
+  },
+  {
+    "id": 8,
+    "name": "Stainless Steel Nail Clipper & File",
+    "category": "Grooming",
+    "price": 850,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=700&q=80",
+    "description": "Precision angled blades with safety stop guard to prevent over-cutting nails."
+  },
+  {
+    "id": 9,
+    "name": "Quick-Dry Microfiber Pet Towel",
+    "category": "Grooming",
+    "price": 750,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=700&q=80",
+    "description": "Super-absorbent microfiber towel absorbing 5x water volume for rapid drying after bath time."
+  },
+  {
+    "id": 10,
+    "name": "Enzymatic Dental Care Kit",
+    "category": "Grooming",
+    "price": 1650,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=700&q=80",
+    "description": "Veterinarian-formulated poultry-flavor enzymatic toothpaste with dual-end toothbrush and finger brush."
+  },
+  {
+    "id": 11,
+    "name": "Premium Dog Food",
+    "category": "Food",
+    "price": 4500,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=700&q=80",
+    "description": "Rich in real chicken protein and whole grains for peak vitality and lean muscle support."
+  },
+  {
+    "id": 12,
+    "name": "Cat Food",
+    "category": "Food",
+    "price": 2800,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?auto=format&fit=crop&w=700&q=80",
+    "description": "Taurine-rich salmon recipe supporting healthy vision, digestion, and shiny fur."
+  },
+  {
+    "id": 13,
+    "name": "Puppy Food",
+    "category": "Food",
+    "price": 3400,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=700&q=80",
+    "description": "Formulated with DHA and essential minerals for healthy brain, bone, and immune growth."
+  },
+  {
+    "id": 14,
+    "name": "Grain-Free Salmon & Sweet Potato",
+    "category": "Food",
+    "price": 4900,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=700&q=80",
+    "description": "Hypoallergenic single-protein dry recipe with omega-3 fatty acids for sensitive stomachs."
+  },
+  {
+    "id": 15,
+    "name": "Gourmet Wet Food Pouch Pack",
+    "category": "Food",
+    "price": 1850,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?auto=format&fit=crop&w=700&q=80",
+    "description": "Delicious gravy assortment of chicken, turkey, and tuna providing wholesome hydration."
+  },
+  {
+    "id": 16,
+    "name": "Timothy Hay & Herbal Meadow Blend",
+    "category": "Food",
+    "price": 1200,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=700&q=80",
+    "description": "Hand-selected high-fiber sun-cured hay promoting optimal digestive and dental health in rabbits."
+  },
+  {
+    "id": 17,
+    "name": "Pet Collar",
+    "category": "Accessories",
+    "price": 850,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=700&q=80",
+    "description": "Padded reflective nylon collar with sturdy quick-release buckle and ID ring."
+  },
+  {
+    "id": 18,
+    "name": "Heavy-Duty Retractable Leash",
+    "category": "Accessories",
+    "price": 1750,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=80",
+    "description": "5-meter tangle-free nylon cord with one-touch quick-lock brake and ergonomic anti-slip grip."
+  },
+  {
+    "id": 19,
+    "name": "Harness",
+    "category": "Accessories",
+    "price": 2100,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=80",
+    "description": "No-pull ergonomic harness with breathable mesh padding and front/back leash attachments."
+  },
+  {
+    "id": 20,
+    "name": "Stainless Steel Non-Slip Bowls",
+    "category": "Accessories",
+    "price": 1100,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=700&q=80",
+    "description": "Rust-proof food-grade double bowl set with rubberized base preventing spills and tip-overs."
+  },
+  {
+    "id": 21,
+    "name": "Interactive Smart Laser Ball",
+    "category": "Accessories",
+    "price": 1400,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=700&q=80",
+    "description": "360-degree self-rolling electronic motion toy with LED light keeping indoor pets active."
+  },
+  {
+    "id": 22,
+    "name": "Pet Toy",
+    "category": "Accessories",
+    "price": 650,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1535294435445-d7249524ef2e?auto=format&fit=crop&w=700&q=80",
+    "description": "Interactive plush squeaky toy designed for gentle tossing and indoor games."
+  },
+  {
+    "id": 23,
+    "name": "Automatic Fresh Water Fountain",
+    "category": "Accessories",
+    "price": 3800,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=80",
+    "description": "2.5L quiet filtration fountain with triple-action carbon filter ensuring fresh, oxygenated water."
+  },
+  {
+    "id": 24,
+    "name": "Pet Carrier",
+    "category": "Accessories",
+    "price": 6200,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=80",
+    "description": "Airline-approved breathable soft-sided carrier with fleece bed and safety strap."
+  }
+]

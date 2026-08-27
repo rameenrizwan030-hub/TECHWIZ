@@ -1,0 +1,396 @@
+/* ==========================================================================
+   FurEver Care - Master Responsive Enhancement Layer
+   Pure fluid behavior, zero design/color/font changes, 100% preservation
+   ========================================================================== */
+
+/* 1. Global Viewport & Box Bounds */
+html,
+body,
+#root,
+#app,
+main {
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img,
+video,
+canvas,
+picture,
+svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  max-width: 100%;
+  font-family: inherit;
+}
+
+/* Prevent auto-zoom on mobile inputs */
+@media (max-width: 767.98px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+/* 2. Grid & Cards Uniformity */
+.product-card,
+.adoption-card,
+.doctor-card,
+.location-card,
+.video-card,
+.medical-card,
+.treatment-card,
+.story-card,
+.event-card,
+.community-feedback-card,
+.stat-card {
+  width: 100%;
+  height: 100%;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+/* 3. Fluid Breakpoint Adjustments */
+
+/* Desktop / Laptop (<= 1199.98px) */
+@media (max-width: 1199.98px) {
+  .nextgen-topbar {
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+  }
+
+  .nav-capsule-island {
+    width: auto !important;
+  }
+
+  .quick-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* Tablet Landscape & Below (<= 991.98px) */
+@media (max-width: 991.98px) {
+  .nextgen-topbar {
+    position: relative !important;
+    top: auto !important;
+    width: 100% !important;
+    border-radius: 0 0 24px 24px !important;
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+    padding: 0 12px 10px 0 !important;
+  }
+
+  .brand-location {
+    display: none !important;
+  }
+
+  .brand-block {
+    min-width: 0 !important;
+    padding: 8px 18px 10px 14px !important;
+    border-bottom-right-radius: 24px !important;
+  }
+
+  .brand-block::after {
+    right: -20px !important;
+    width: 20px !important;
+    height: 20px !important;
+    border-top-left-radius: 20px !important;
+    box-shadow: -6px -6px 0 6px #FFFFFF !important;
+  }
+
+  .nav-capsule-island {
+    margin-top: 4px !important;
+    margin-left: auto !important;
+  }
+
+  .capsule-actions {
+    gap: 6px !important;
+  }
+
+  .mobile-capsule-dropdown {
+    left: 14px !important;
+    right: 14px !important;
+    width: calc(100% - 28px) !important;
+  }
+
+  /* Portal Layout for Tablet */
+  .portal-layout {
+    display: block !important;
+    min-height: auto !important;
+  }
+
+  .sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    left: -290px !important;
+    width: 280px !important;
+    height: 100vh !important;
+    z-index: 1050 !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25) !important;
+    transition: left 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  }
+
+  .sidebar.open {
+    left: 0 !important;
+  }
+
+  .portal-content {
+    width: 100% !important;
+  }
+
+  .mobile-nav {
+    display: flex !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 900 !important;
+  }
+
+  .hero {
+    padding-top: 4px !important;
+    padding-bottom: 20px !important;
+  }
+
+  .hero-section,
+  .hero-content,
+  .hero-grid {
+    min-height: auto !important;
+  }
+
+  .hero-content {
+    padding-top: 10px !important;
+    padding-bottom: 20px !important;
+  }
+
+  .hero-stage {
+    height: 360px !important;
+    margin-top: 6px !important;
+    transform: none !important;
+  }
+
+  .min-vh-75 {
+    min-height: auto !important;
+    padding: 10px 0 !important;
+  }
+
+  .filters-bar {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  .filters-bar select,
+  .filters-bar input {
+    width: 100% !important;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .recommend-radios {
+    flex-direction: column !important;
+  }
+
+  .feedback-personalize-pill {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+  }
+
+  .feedback-personalize-pill .btn {
+    width: 100% !important;
+  }
+}
+
+/* Mobile Devices (<= 767.98px) */
+@media (max-width: 767.98px) {
+  body {
+    font-size: 15px;
+  }
+
+  .brand {
+    font-size: 1.15rem !important;
+  }
+
+  .brand-mark {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .hero {
+    padding-top: 0 !important;
+    padding-bottom: 16px !important;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 8.5vw, 3rem) !important;
+    line-height: 1.12 !important;
+    margin: 8px 0 !important;
+  }
+
+  .hero-text {
+    font-size: 1rem !important;
+  }
+
+  .hero-points {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
+
+  .hero-cta-row {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+  }
+
+  .hero-cta-row .btn {
+    width: 100% !important;
+  }
+
+  .hero-stage {
+    height: 310px !important;
+    margin-top: 4px !important;
+  }
+
+  .hero-character-wrap {
+    width: 60% !important;
+  }
+
+  .mini-card {
+    transform: scale(0.82) !important;
+  }
+
+  .hero-stage .card-one {
+    left: 0 !important;
+    bottom: 20px !important;
+  }
+
+  .hero-stage .card-two {
+    right: 0 !important;
+    top: 8px !important;
+  }
+
+  .quick-nav-strip {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .quick-nav-item {
+    width: 100% !important;
+    justify-content: flex-start !important;
+  }
+
+  .filter-pills {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+    width: 100% !important;
+  }
+
+  .filter-pills button {
+    flex: 1 1 auto !important;
+    text-align: center !important;
+    padding: 7px 12px !important;
+    font-size: 0.84rem !important;
+  }
+
+  .role-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .stats-grid,
+  .quick-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .star-rating-widget {
+    gap: 4px !important;
+  }
+
+  .star-rating-widget .star-btn {
+    font-size: 1.5rem !important;
+    padding: 0 2px !important;
+  }
+
+  .rating-score-label {
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-top: 6px !important;
+    justify-content: center !important;
+  }
+
+  .feedback-card-wrap {
+    padding: 20px 16px !important;
+  }
+
+  .content-card {
+    padding: 18px 14px !important;
+  }
+
+  .portal-view {
+    padding: 16px 10px !important;
+  }
+
+  .modal-dialog {
+    margin: 12px !important;
+  }
+
+  .app-toast {
+    right: 12px !important;
+    left: 12px !important;
+    bottom: 16px !important;
+    max-width: calc(100% - 24px) !important;
+    text-align: center !important;
+  }
+}
+
+/* Extra Small Phones (<= 420px) */
+@media (max-width: 420px) {
+  .brand span {
+    font-size: 1rem !important;
+  }
+
+  .capsule-btn {
+    padding: 5px 8px !important;
+    font-size: 0.74rem !important;
+  }
+
+  .hero h1 {
+    font-size: 1.85rem !important;
+  }
+
+  .hero-stage {
+    height: 270px !important;
+  }
+
+  .hero-character-wrap {
+    width: 65% !important;
+  }
+
+  .hero-glow-blob,
+  .hero-ring {
+    width: 180px !important;
+    height: 180px !important;
+  }
+
+  .mini-card {
+    display: none !important;
+  }
+}

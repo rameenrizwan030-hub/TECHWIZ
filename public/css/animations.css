@@ -1,0 +1,58 @@
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0);
+  }
+  50% {
+    transform: translateY(-15px) rotate(5deg);
+  }
+}
+@keyframes ticker {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-35%);
+  }
+}
+.floating {
+  animation: float 5s ease-in-out infinite;
+}
+.p2 {
+  animation-delay: 1.2s;
+}
+.p3 {
+  animation-delay: 2s;
+}
+.ticker span {
+  animation: ticker 18s linear infinite;
+}
+.role-card,
+.quick-link,
+.product-card,
+.adoption-card,
+.story-card,
+.event-card,
+.stat-card {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+.product-card:hover,
+.adoption-card:hover,
+.story-card:hover,
+.event-card:hover,
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px rgba(67, 43, 125, 0.14);
+}
